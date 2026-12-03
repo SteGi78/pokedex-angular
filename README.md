@@ -1,5 +1,9 @@
 # Pokédex – Angular Version (Portfolio)
 
+**[Pokédex im Browser öffnen](https://stegi78.github.io/pokedex-angular/)**
+
+Die Demo lädt Pokémon-Daten über die PokéAPI.
+
 Dieses Projekt ist die **Angular-Umsetzung** deiner ursprünglichen Vanilla-JS Pokédex-App.
 
 ## Features
@@ -33,4 +37,3 @@ Danach kannst du den Inhalt aus `dist/pokedex-angular/` deployen (z. B. in ein
 - `src/app/services/poke-api.service.ts` → API + Caching + Evolution
 - `src/app/pages/pokedex-page.component.ts` → UI-State + Filter/Sort + Modal-Navigation
 - `src/app/components/*` → saubere UI-Komponenten (Header, List, Card, Modal, Footer)
-
